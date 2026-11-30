@@ -1,4 +1,4 @@
-"""Exporta um trace do modelo IRT para o simulador INTUIRT.
+"""Exporta um trace do modelo INTUIRT (modelo_irt.py) para o simulador INTUIRT.
 
 Uso:
     python exportar_intuirt.py <modulo> <topologia> <semente> > trace.json
